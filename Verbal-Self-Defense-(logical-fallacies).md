@@ -1,10 +1,15 @@
-## What are logical fallacies and why do they matter?
+# What are logical fallacies and why do they matter?
 
-Logical fallacies are really easy to recognize, in spite of their jargon-y names. In fact, children use them all the time. 
+Logical fallacies are easy to recognize, in spite of their jargon-y names. Children use them all the time. 
 
-This is the term for a type of persuasive statement. They are called logical fallacies because they seem logical, and are similar to valid logical and rhetorical devices, but they don’t hold up under logical analysis or scrutiny. 
+A little background on how they fit into the larger universe of argument. Then, some detailed examples follow.
 
-They are rhetorical devices and can be categorized as appeals to credibility, logic, and emotion (ethos, logos, pathos). Interestingly, they also connect to Maslow's hierarchy of needs, hooking our psychological need for belonging, esteem, and achievement.
+## Background
+Arguments follow certain linguistic and logical patterns, called rhetoric. The patterns are specific rhetorical devices or techniques. These devices and techniques are categorized as appeals to credibility, logic, or emotion (ethos, logos, pathos). 
+
+Interestingly, the appeals also connect to Maslow's hierarchy of needs, hooking our psychological need for achievement, esteem, and belonging. 
+
+Logical fallacies are rhetorical devices. They are called logical fallacies because they seem logical, and follow similar patterns as valid logical and rhetorical devices, but they don’t hold up under logical analysis or scrutiny. To put it simply: They sound okay, but don't make sense or are false.
 
 We all use rhetoric all the time. It is an essential part of communications, and there are valid ways to use rhetorical devices, combined with facts and evidence, to be an effective and persuasive communicator. 
 
@@ -13,6 +18,8 @@ But there is a dark side when rhetoric is used to undermine rather than reinforc
 When you see these types of comments, do not take the bait. Instead, redirect back to the issue at hand. If the bait works, the discussion about the real issue is derailed and invariably becomes a circular, pointless, often emotional fight that no one can win. And, winning is not the point. The fight is the point.
 
 Some common fallacies are listed below, with suggestions for how to respond. Note that on social media, it is generally the best option to state the logical fallacy in play, restate the true issue and/or facts, and then mute that account. The intent is not to engage, but to alert others so that they can also recognize the fallacies and avoid taking the bait. 
+
+#Details, examples, and how to respond
 
 ## Credibility (achievement)
 
@@ -24,24 +31,25 @@ The bait:
 * Claiming you did something as bad or worse, are not smart, or are not capable. 
 * It can also involve attacking the sources or facts being used.
 
-### He Said / She Said (Appeal to Authority)
+### Testimonial (Appeal to Authority)
 The only evidence provided is a third party’s opinion or claim, avoiding or omitting facts and evidence. The goal is to debate the credibility of their authority figure versus you, and forget all about the issue.
 
 The bait:
 * Implies you cannot possibly know better than their authority figure. 
 * "I know it is true because 45 said so, and he definitely smarter than you. I know he's smarter because he is a bazillionaire and you are not."
 
-### Know-it-all (alphabet soup)
+### Expert (alphabet soup)
 Similar to He Said above. Someone explains something to you, using a lot of big words, acronyms, and long sentences that are confusing, especially when including references to statistics and analysis. Often, you cannot make any sense of what they are trying to say. When you can, it seems clear they seem to have a highly biased or flawed point of view. A great example of this is “mansplaining”.
 
 The bait: You cannot possibly know as much as I know. Note that they will lie about their expertise, especially if they are part of some paid operation. But, that doesn't matter. That is the bait. 
 
-### I’ll Believe It When I See It (Appeal to Ignorance)
-Concluding something exists or does not exist, when there is zero evidence either way. Conspiracies thrive on this. Requiring everything to be tangible and concrete, rejection of complex facts and scientific concepts because they cannot be quite literally touched or seen first hand right here and right now. Alternately, requiring no evidence whatsoever of a claim and denying overwhelming evidence to the contrary.
+### Burden of Proof (Appeal to Ignorance)
+Concluding something exists or does not exist, when there is zero evidence either way. Conspiracies thrive on this. McCarthy used this to convict people as communists, claiming that the lack of evidenced meant they *must be* communists. 
+The effect is to move the burden of proof off of the person making the claim, and onto the person being accused. 
 
 The bait: 
 * God exists, therefore we have to <insert claim>
-* It is freezing and I am always cold, so global warming isn’t real
+* Hillary Clinton is running a sex trafficking ring out of her basement
 * I cannot see the plastic in the ocean, and I wasn’t alive when there was no plastic in the ocean, so either it doesn’t exist or it isn’t a problem
 * I don’t remember / didn’t personally experience the holocaust or 9/11, so it is a hoax
 
