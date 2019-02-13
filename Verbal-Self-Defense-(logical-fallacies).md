@@ -5,7 +5,7 @@ Logical fallacies are easy to recognize, in spite of their jargon-y names. Child
 A little background on how they fit into the larger universe of argument. Then, some detailed examples follow.
 
 ## Background
-Arguments follow certain linguistic and logical patterns, called rhetoric. The patterns are specific rhetorical devices or techniques. These devices and techniques are categorized as appeals to credibility, logic, or emotion (ethos, logos, pathos). 
+Arguments follow certain linguistic and logical patterns, collectively called rhetoric. The patterns are specific rhetorical devices or techniques. These devices and techniques are categorized as appeals to credibility, logic, or emotion (ethos, logos, pathos). 
 
 Interestingly, the appeals also connect to Maslow's hierarchy of needs, hooking our psychological need for achievement, esteem, and belonging. 
 
