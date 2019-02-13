@@ -71,7 +71,16 @@ This is a less aggressive form of Strawman. When someone takes a moderate statem
 Bait: 
 * If we let trans people use their preferred bathroom, they will molest your children. 
 * A carbon tax will be the end of our entire industrial economy. 
-* If we let any refugees in, they will take all the jobs from white people, rape us, and make our nation a lawless hell. 
+* If we let any refugees in, they will take all the jobs from white people, rape us, and make our nation a lawless hell.
+
+### How to respond to attacks on logic
+* Call out the bait, "This is not a debate about the crime of child molestation."
+* Restate the issue as briefly as possible. "This is a discussion about practical use of public bathrooms."
+* Directly call out their unstated assumptions and insert facts: "Do you really believe that all trans people are pedophiles?" (No, but some are.) "The rate of pedophilia among trans community is vastly lower than in the general population. In fact, …"
+* Or, try a thought experiment that takes the ridiculous situation out of context in such a way it is clearly **not** logical: 
+* "I have really curly hair. You must be worried about me using public restrooms. I might either pull out everyone's straight hair or try aggressively to curl their hair?" (That's ridiculous!) "Of course it is! A personal feature or trait is not going to make me suddenly act in criminal or bizarre ways, in a restroom or anywhere else."
+* "If a clown goes into a restroom, do they force everyone to start laughing hysterically, or else?" (of course not, but clowns are creepy, so maybe, they say.) "Okay, fair. But, surely you can see your logic is flawed?"
+
 
 ## Emotional (belonging)
 ### Black & White (False Dichotomy) 
