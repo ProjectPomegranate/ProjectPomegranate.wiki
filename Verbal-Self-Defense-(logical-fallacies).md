@@ -38,7 +38,7 @@ The bait:
 * Implies you cannot possibly know better than their authority figure. 
 * "I know it is true because 45 said so, and he definitely smarter than you. I know he's smarter because he is a bazillionaire and you are not."
 
-### Expert (alphabet soup)
+### Expert / Facts and Figures (alphabet soup)
 Similar to He Said above. Someone explains something to you, using a lot of big words, acronyms, and long sentences that are confusing, especially when including references to statistics and analysis. Often, you cannot make any sense of what they are trying to say. When you can, it seems clear they seem to have a highly biased or flawed point of view. A great example of this is “mansplaining”.
 
 The bait: You cannot possibly know as much as I know. Note that they will lie about their expertise, especially if they are part of some paid operation. But, that doesn't matter. That is the bait. 
@@ -54,9 +54,9 @@ The bait:
 * I don’t remember / didn’t personally experience the holocaust or 9/11, so it is a hoax
 
 ### How to respond to attacks on credibility of sources, facts, and evidence
-* Call out the bait, "This is not a debate about <blank> credibility."
-* Restate the issue as briefly as possible. "This is a discussion about the long term affects of water-borne plastics on the food supply."
-* Reiterate the facts. I like to post several very credible sources super fast, in a threaded response. They never read them, of course. Usually they go away. Sometimes they try to hook again. Just, lather, rinse, repeat. Block if it gets old.
+1. Call out the bait: "This is not a debate about <blank's> credibility."  Or: "This is not a discussion about evidence we lack and facts we do not know."
+2. Restate the issue as briefly as possible. "This is a discussion about the known long term affects of water-borne plastics on the food supply."
+3. Reiterate the facts. I like to post several very credible sources super fast, in a threaded response. They never read them, of course. Usually they go away. Sometimes they try to hook again. Just, lather, rinse, repeat. Block if it gets old.
 
 
 ## Logic (esteem)
@@ -109,6 +109,13 @@ The bait:
 * A lot of people are saying… 
 * Everyone is doing it… ]
 * Wow, you mean you haven’t / don’t / aren’t ?!?!
+
+### How to respond to attacks on emotion
+1. Unlike the credibility or logic, it rarely helps to recognize the bait. Ignore it. 
+2. Go immediately to stating statistics. The idea is to subvert the emotional nonsense, and move to facts and evidence. 
+3. If can also cite sources or refer to experts. They will then attack those. Refer to the section above on "How to respond to attacks on credibility".
+3. If they are a real person and seem a little open, you can subtly try to shift their emotions towards sympathy and connection. But, be careful not to engage around their baiting statements. Keep to the issues, facts, and evidence; try for finding common ground.
+
 
 
 
