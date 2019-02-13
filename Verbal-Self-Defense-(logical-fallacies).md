@@ -15,7 +15,7 @@ We all use rhetoric all the time. It is an essential part of communications, and
 
 But there is a dark side when rhetoric is used to undermine rather than reinforce facts and reality. When such statements are used to attack or manipulate people in large numbers, they are being weaponized for brainwashing, propaganda, or disinformation.
 
-When you see these types of comments, do not take the bait. Instead, redirect back to the issue at hand. If the bait works, the discussion about the real issue is derailed and invariably becomes a circular, pointless, often emotional fight that no one can win. And, winning is not the point. The fight is the point.
+When people antagonize you or make you feel uncomfortable in a discussion, they may be using the logical fallacies. Do not take the bait. Instead, redirect back to the issue at hand and proceed with factual, non-emotional statements. If the bait works, the discussion about the real issue is derailed and invariably becomes a circular, pointless, often emotional fight that no one can win. (And, winning is not the point, if they are a sock-puppet, troll, or bot. The fight is the point.)
 
 Some common fallacies are listed below, with suggestions for how to respond. Note that on social media, it is generally the best option to state the logical fallacy in play, restate the true issue and/or facts, and then mute that account. The intent is not to engage, but to alert others so that they can also recognize the fallacies and avoid taking the bait. 
 
