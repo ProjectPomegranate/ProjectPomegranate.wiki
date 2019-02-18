@@ -43,6 +43,7 @@ basic git commands
 This will create a local copy of everything in the wiki at the time
 
 Make your edits and when you are happy with it 
+
 `git add .`
 
 This will add the files you changed to the local repository
