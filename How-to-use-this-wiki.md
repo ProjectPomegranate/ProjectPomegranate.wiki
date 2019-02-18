@@ -38,18 +38,18 @@ it will allow for the use of SSH and generally makes things a lot easier.
 basic git commands
 
 #### Checkout the stuffs
-git clone git@github.com:ProjectPomegranate/ProjectPomegranate.wiki.git
+`git clone git@github.com:ProjectPomegranate/ProjectPomegranate.wiki.git`
 
 This will create a local copy of everything in the wiki at the time
 
 Make your edits and when you are happy with it 
-git add .
+`git add .`
 
 This will add the files you changed to the local repository
 
-git commit -m "Some notes about what you did"
+`git commit -m "Some notes about what you did"` <== Please don't use that message 
 
-git push
+`git push`
 
 This will upload your edits to the github website
 
