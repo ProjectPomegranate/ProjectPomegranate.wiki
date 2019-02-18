@@ -3,7 +3,7 @@
 ## Contents
 
 ### [Bot Spotting Tools](Bot-Spotting-Tools.md)
-### [Countering Deception & Disinformation Online](CounteringDisinfo.md)
+### [Countering Disinformation](Countering-Disinformation.md)
 ### [Glossary](Glossary.md)
 ### [Home](Home.md)
 ### [Muslims](Muslims.md)
