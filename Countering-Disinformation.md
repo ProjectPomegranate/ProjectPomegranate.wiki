@@ -48,18 +48,18 @@ Countering this may look like:
 * Clear, unified messages from celebrities, prominent citizens, and politicians
 * Clear Dem platform messages that are used across the board, albeit slightly different: unify!
 
-Another model summarized below that focuses on technical systems and processes:
+### Another model summarized below that focuses on technical systems and processes:
 An organization must have a variety of counter-deception systems to be effective, including:
 counterdeception technical methods;
 system architecture to support counterdeception operations;
 counterdeception planning and collection strategies;
 counterdeception information processing systems for:
-– analysis methodology and workﬂow:
-– processing ﬁlters and knowledge bases;
-– computational analytic support tools;
-– analytic tool workﬂow.
+* analysis methodology and workﬂow:
+* processing ﬁlters and knowledge bases;
+* computational analytic support tools;
+* analytic tool workﬂow.
 counterdeception analysis, decision support, and production systems:
-– deception analytic ﬂow;
-– considering alternatives analysis;
-– deception warning.
+* deception analytic ﬂow;
+* considering alternatives analysis;
+* deception warning.
 counterdeception system performance & effectiveness measures.
