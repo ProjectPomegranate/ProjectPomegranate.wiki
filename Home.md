@@ -6,7 +6,7 @@
 ### [Countering Disinformation](Countering-Disinformation)
 ### [Glossary](Glossary)
 ### [Home](Home)
-### [How to use this wiki](How-to-use-this-wiki):wq
+### [How to use this wiki](How-to-use-this-wiki)
 ### [Muslims](Muslims)
 ### [Propaganda / Misinformation / Fake News](Propaganda-Misinformation-Fake-News)
 ### [Resources](Resources)
