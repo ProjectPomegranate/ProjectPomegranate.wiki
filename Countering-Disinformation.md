@@ -58,8 +58,10 @@ counterdeception information processing systems for:
 * processing ﬁlters and knowledge bases;
 * computational analytic support tools;
 * analytic tool workﬂow.
+
 counterdeception analysis, decision support, and production systems:
 * deception analytic ﬂow;
 * considering alternatives analysis;
 * deception warning.
+
 counterdeception system performance & effectiveness measures.
