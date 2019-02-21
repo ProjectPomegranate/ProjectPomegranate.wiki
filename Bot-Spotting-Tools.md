@@ -22,3 +22,7 @@
 
 * [{TweetBotOrNot}](https://mikewk.shinyapps.io/botornot/)
 
+* [Networks® by OSoMe](http://osome.iuni.iu.edu/tools/networks)
+
+    * [More Tools by OSoMe here](http://osome.iuni.iu.edu/tools/)
+
