@@ -8,3 +8,9 @@
 * **Meatpuppet:** Similar to a sock, but multiple people are involved. If I hired someone to just agree with and retweet me all day, that’d be a meat puppet.
 * **Troll:** An account pushing a particular agenda, either because they like arguing with the other side, they’re working from an active agenda, or attempting to spread doubt and misinformation.
 
+
+For the wiki definitions, add Repeaters and Amplifiers. 
+
+And come up with something other than "meat puppet"? Even if we have our own term. That is such a turn off. Too geeky/dev culture.
+
+Alternatives: Useful idiot, Minion, or Human bot?  
