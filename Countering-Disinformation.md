@@ -1,6 +1,6 @@
 # [Cyber Counter-deception](https://www.researchgate.net/publication/314082285_Cyber_Counterdeception_How_to_Detect_Denial_Deception_DD)
 
-## What You Can Do to Counter Disinformation.
+## What You Can Do to Counter Disinformation  
 Following are a few human processes for effective counter-propaganda, applied to what we are doing in terms of bots and bad actors.  This page has grown out of the model described in the Cyber Counter-deception piece linked to the heading above.
 
 Bottom line: 'Simple, clear, unified, and often-repeated' works best to reinforce the factual narrative and social norms.
@@ -41,7 +41,7 @@ Countering this may look like:
 
 Countering this may look like:  
 * Get in front of their stories! Be proactive, not just reactive
-* Pre-empt the opportunity for deception or lies by anticipating the opportunities they use, then encouraging media and politicians to work in concert against this common enemy
+* Preempt the opportunity for deception or lies by anticipating the opportunities they use, then encouraging media and politicians to work in concert against this common enemy
 * Create a narrative based on fact and frame it strongly, simply, clearly, and emotionally 
 * Calls to action 
 * Clear social norms stated overtly, simply, repeated (ie: 'of course discrimination is bad! This is not even a question.' Use humor and shame them on their own terms — so, if Christian, use that angle)
