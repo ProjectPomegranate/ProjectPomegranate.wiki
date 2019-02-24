@@ -1,40 +1,40 @@
-_****NOTE: This is from a post I wrote in 2017, around the first Muslim Ban. The info about the numbers of ISIS and the situation in Syria are out of date. The current administration’s information is not reliable on this. I am looking at reliable sources and can revise shortly. Meanwhile, CNN’s fact sheet brings some of this information up to date._
+_****NOTE: This is from a post one of our contributors wrote in 2017, around the first Muslim Ban. The info about the numbers of ISIS and the situation in Syria are out of date. The current administration’s information is not reliable on this. We are looking at reliable sources and plan to revise shortly. Meanwhile, CNN’s fact sheet brings some of this information up to date._
 
 # Muslims, Sharia, and ISIS: Facts
 
 ## Muslims
 
 ### United States: 
-Less than 1% of the people are Muslim. Some are immigrants and some are established citizens. Muslims come in all colors and ethnicities. Not all Arabs are Muslim; and, not all Muslims are Arab. 
-* 96% of US Muslims believe in God
+Less than 1% of people in the U.S. are Muslim. Some are immigrants, and some are established citizens. Muslims come in all colors and ethnicities. Not all Arabs are Muslim, and not all Muslims are Arab. 
+* 96% of U.S. Muslims believe in God
 * 65% pray at least once a day
 * 47% go to services each week
-* These numbers are about the same for people who identify as Christian in the US. 
+* These numbers are about the same as those for people who identify as Christian in the U.S. 
 
 ### Worldwide: 
-1.6 billion people are Muslims. The majority of Muslims live in the Asia-Pacific region, with the largest numbers in Indonesia and India. Yes, India—not Pakistan. The vast majority of Muslims and Islamic nations do not view ISIS favorably and have denounced ISIS.
-* 23% of the world’s population
+1.6 billion people are Muslims. The majority of Muslims live in the Asia-Pacific region, with the largest numbers in Indonesia and India. Yes, India — not Pakistan. The vast majority of Muslims and Islamic nations do **not** view ISIS favorably, and have denounced ISIS.
+* 23% of the world’s population is Muslim
 * Islam is the name of the religion; Muslim is the name of the believers.
 * Customs and traditions vary significantly according to the geography.
-* Less than 12,000 are ISIS fighters. This means less than 0.0000075% of Muslims in the world are ISIS fighters.
+* Fewer than 12,000 are ISIS fighters. This means less than 0.0000075% of Muslims in the world are ISIS fighters.
 
 ## Sharia
 
-Sharia is a code for living. While it is sometimes called “Islamic Law” and the word in fact means “law”, it is more like the Ten Commandments than an actual legal system. The guidelines for living include giving alms, for example. A few nations have aspects of their legal systems based on some of the principles in the Koran but fears about established Sharia Courts in the United States are simply false conspiracy theories. (See other post titled Sharia.)
+Sharia is a code for living. While it is sometimes called “Islamic Law” and the word in fact means “law”, it is more like the Ten Commandments than an actual legal system. The guidelines for living include giving alms, for example. A few nations have aspects of their legal systems based on some of the principles in the Koran, but fears about established Sharia Courts in the United States are simply false conspiracy theories.   
 
-The US court system is based on a combination common law (customs and precedent largely ported from Europe), statutory law (legislation), and constitutional law. 
+The U.S. court system is based on a combination of common law (customs and precedent largely ported from Europe), statutory law (legislation), and constitutional law. 
 
 ## ISIS 
 
-ISIS killed about 1,400 people in 21 countries since emergence. In Syria, 400,000 to 470,000 people have been killed in the last few years resulting from actions of Assad, Russia, and the United States; the dead include mostly civilians and estimates of 50,000 children.
+ISIS killed about 1,400 people in 21 countries since emergence. In Syria, 400,000 to 470,000 people have been killed in the last few years resulting from actions of Assad, Russia, and the United States; the dead include mostly civilians, and estimates of 50,000 children.
 
 * Mid-2015:  20,000 to 31,500 fighters 
 * February 2016: 19,000 to 25,000 fighters
 * July 2016: 12,000 fighters
-* US, Russia, and Assad combined did reduce the territory held and numbers of fighters—and, at an enormous, disproportionate cost of civilian lives. 
+* U.S., Russia, and Assad combined did reduce the territory held and numbers of fighters, at an enormous, disproportionate cost of civilian lives. 
 * Trump didn’t decimate ISIS (though I expect he will claim and take credit for it) (updated to add: he did).  
 
-Conclusion: The US ban on Syrian refugees is not only illegal but also immoral. The US is, in part, responsible for their diaspora, their refugee crisis. Equating Arab and Muslim—or Arab and ISIS—is false. Doing so leads to policy that will not be effective and doesn’t address actual issues. Focusing on false concerns doesn’t fix real problems.
+Conclusion: The U.S. ban on Syrian refugees is not only illegal but also immoral. The U.S. is, in part, responsible for their diaspora, their refugee crisis. Equating Arab and Muslim — or Arab and ISIS — is false. Doing so leads to policy that will not be effective and doesn’t address actual issues. Focusing on false concerns doesn’t fix real problems.
 
 ## Sources:
 I find the ones linked here to be the easiest to read. Other sources I like are the CIA World Factbook, The New York Times, and BBC. While less reliable, I also confirmed on Russia Today and Fox News, just to ensure the facts are not disputed or in question. They are not.
