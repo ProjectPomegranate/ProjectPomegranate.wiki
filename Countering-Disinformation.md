@@ -1,7 +1,7 @@
 # [Cyber Counter-deception](https://www.researchgate.net/publication/314082285_Cyber_Counterdeception_How_to_Detect_Denial_Deception_DD)
 
 ## What You Can Do to Counter Disinformation. 
-Following are a few human processes for effective counter-propaganda, applied to what we are doing in terms of bots and bad actors.  This page has grown out of the model described in the CyberCounter-deception piece linked to the heading above.
+Following are a few human processes for effective counter-propaganda, applied to what we are doing in terms of bots and bad actors.  This page has grown out of the model described in the Cyber Counter-deception piece linked to the heading above.
 
 Bottom line: 'Simple, clear, unified, and often-repeated' works best to reinforce the factual narrative and social norms.
 
