@@ -8,6 +8,6 @@
 ### [Home](Home)
 ### [How to use this wiki](How-to-use-this-wiki)
 ### [Resources](Resources)
-### [Tools: Bot Spotting](Tools:-Bot-Spotting)
+### [Tools_Bot Spotting](Tools_Bot-Spotting)
 ### [Verbal Self-Defense and Logical Fallacies](Verbal-Self-Defense-(logical-fallacies))
 ### [Where Is ... ?](WhereIS)
