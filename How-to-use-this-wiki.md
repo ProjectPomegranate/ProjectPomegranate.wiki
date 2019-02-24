@@ -2,18 +2,18 @@
 
 ## Github
 
-We are using Githib to host this wiki. It provides a space that everyone can get to and is 
-not hosted on a service that requires payment. Hopefully this will provide some resiliance 
+We are using Github to host this wiki. It provides a space that everyone can get to and is 
+not hosted on a service that requires payment. Hopefully this will provide some resilience 
 in case of people problems, natural disasters or nuclear war. 
 
 ## Git
 
-Git is a version control system that allows us to see what changed in a document or code over time
+Git is a version control system that allows us to see what changed in a document or code over time,
 and see who made what changes. When working on a collaborative project this has multiple advantages. 
 This allows a person to work on a document or code and check it back into the system. If two or more
-people were working on the same document but their changes don't affect one another it will all commit
-without issue. If however there is a "collision" then the last person to commit must review the changes
-to select what gets committed. This is a much better approach then having the last person overwrite all 
+people were working on the same document, but their changes don't affect one another, it will all commit
+without issue. If however there is a "collision", then the last person to commit must review the changes
+to select what gets committed. This is a much better approach than having the last person overwrite all 
 the changes someone else made. 
 
 A lot of information about Git and how it works is in this free book - https://git-scm.com/book/en/v2
@@ -30,7 +30,7 @@ https://help.github.com/articles/documenting-your-project-with-wikis/
 ### Editing Locally
 What if I'm on a camping trip in the middle of nowhere and I must edit the wiki NOW!!!?
 
-Well, first put the tech down and enjoy the outdoors, if you need help with that call me!
+Well, first put the tech down and enjoy the outdoors; if you need help with that call me!
 Second, I hope you cloned the wiki before you left. Github provides a link to clone the 
 wiki but don't use the one provided. Use this one `git@github.com:ProjectPomegranate/ProjectPomegranate.wiki.git`
 it will allow for the use of SSH and generally makes things a lot easier. 
