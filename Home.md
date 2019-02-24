@@ -2,8 +2,8 @@
 
 ## Contents
 
-### [Actions: Countering Disinformation](Actions:-Countering-Disinformation)
-### [Facts Over Fables: Muslims](Facts-Over-Fables:-Muslims)
+### [Actions_Countering Disinformation](Actions_Countering-Disinformation)
+### [Facts Over Fables_Muslims](Facts-Over-Fables_Muslims)
 ### [Glossary](Glossary)
 ### [Home](Home)
 ### [How to use this wiki](How-to-use-this-wiki)
