@@ -1,6 +1,6 @@
 # [Cyber Counter-deception](https://www.researchgate.net/publication/314082285_Cyber_Counterdeception_How_to_Detect_Denial_Deception_DD)
 
-## What You Can Do to Counter Disinformation. 
+## What You Can Do to Counter Disinformation.
 Following are a few human processes for effective counter-propaganda, applied to what we are doing in terms of bots and bad actors.  This page has grown out of the model described in the Cyber Counter-deception piece linked to the heading above.
 
 Bottom line: 'Simple, clear, unified, and often-repeated' works best to reinforce the factual narrative and social norms.
@@ -34,13 +34,13 @@ Countering this may look like:
 * Create a hashtag or message that is exactly opposite in meaning, which uses the same language and emotion, but the opposite meaning or effect; use their own arguments against them
 * Undermine their fears, override those fears 
 * Putin fears a united, strong USA, fears a united NATO --> reiterate all the ways we are united and agree (ie: 'we all dislike pedophiles' when they try to assert fearful LGBTQ+ pedo misinfo)
-* While we continue to counter his attacks, we also go on the offensive around these issues — ie: getting many states united, as with the 17 states suing over the separation of families.
-* Enlisting multinational coalitions for an international show of force — ie: you may have our president for now, but you do not have the rest of us — and he is on his way out.
+* While we continue to counter his attacks, we also go on the offensive around these issues — ie: getting many states united, as with the 17 states suing over the separation of families
+* Enlisting multinational coalitions for an international show of force — ie: 'you may have our president for now, but you do not have the rest of us — and he is on his way out'
 
 ### Function 4: penetrating through the deception to discern the adversary’s real capabilities and intentions – what they want you to believe or to do
 
 Countering this may look like:  
-* Get in front of their stories! Be proactive, not just reactive.
+* Get in front of their stories! Be proactive, not just reactive
 * Pre-empt the opportunity for deception or lies by anticipating the opportunities they use, then encouraging media and politicians to work in concert against this common enemy
 * Create a narrative based on fact and frame it strongly, simply, clearly, and emotionally 
 * Calls to action 
@@ -48,20 +48,18 @@ Countering this may look like:
 * Clear, unified messages from celebrities, prominent citizens, and politicians
 * Clear Dem platform messages that are used across the board, albeit slightly different: unify!
 
-### Another model summarized below that focuses on technical systems and processes:
+### Another model that focuses on technical systems and processes
 An organization must have a variety of counter-deception systems to be effective, including:  
-counter-deception technical methods;
-system architecture to support counter-deception operations;
-counter-deception planning and collection strategies;
-counter-deception information processing systems for:  
-* analysis methodology and workﬂow:
-* processing ﬁlters and knowledge bases;
-* computational analytic support tools;
-* analytic tool workﬂow.
-
-counter-deception analysis, decision support, and production systems:  
-* deception analytic ﬂow;
-* considering alternatives analysis;
-* deception warning.
-
-counter-deception system performance & effectiveness measures.
+* counter-deception technical methods  
+* system architecture to support counter-deception operations  
+* counter-deception planning and collection strategies  
+* counter-deception information processing systems for:  
+   * analysis methodology and workﬂow  
+   * processing ﬁlters and knowledge bases  
+   * computational analytic support tools  
+   * analytic tool workﬂow  
+* counter-deception analysis, decision support, and production systems:  
+   * deception analytic ﬂow  
+   * considering alternatives analysis  
+   * deception warning  
+* counter-deception system performance & effectiveness measures  
