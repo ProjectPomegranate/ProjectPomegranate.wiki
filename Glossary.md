@@ -8,7 +8,7 @@
 * **Minion:** Similar to a sock puppet, but multiple people are involved. If I hired someone to just agree with and retweet me all day, that’d be a minion.  
 * **Human Bot:** Alternative for minion.  
 * **Troll:** An account pushing a particular agenda, either because they like arguing with the other side, they’re working from an active agenda, or attempting to spread doubt and misinformation.  
-* ***PAM:** Positive Active Measures; an active response to counter disinformation or bad actors.  
+* **PAM:** Positive Active Measures; an active response to counter disinformation or bad actors.  
 * **Amplifier:** (TBD)  
 * **Repeater:** (TBD)   
 
