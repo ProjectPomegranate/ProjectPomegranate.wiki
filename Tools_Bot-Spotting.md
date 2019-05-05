@@ -28,4 +28,7 @@
 
 * [botson](http://botson.net/) (Chrome extension to help detect Twitter bots in your newsfeed; uses Botometer® under the hood)
 
+* [x0rz/tweets_analyzer: Tweets metadata scraper & activity analyzer](https://github.com/x0rz/tweets_analyzer) (Python script to analyze a Twitter profile)
+
+
 
